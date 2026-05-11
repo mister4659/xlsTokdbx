@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>Library</OutputType>
+        <TargetFramework>net48</TargetFramework>
+        <RootNamespace>xlsToKdbx</RootNamespace>
+        <AssemblyName>xlsToKdbx</AssemblyName>
+        <Nullable>disable</Nullable>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <LangVersion>5</LangVersion>
+        <UseWindowsForms>true</UseWindowsForms>
+        <Product>KeePass Plugin</Product>
+        <AssemblyTitle>xlsToKdbx</AssemblyTitle>
+        <Company>LFCompany</Company>
+        <Version>1.2.0.0</Version>
+        <FileVersion>1.2.0.0</FileVersion>
+    </PropertyGroup>
+    <ItemGroup>
+        <Reference Include="KeePass">
+            <HintPath>..\KeePass.exe</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="WindowsBase" />
+        <Reference Include="System.Xml" />
+        <Reference Include="System.Xml.Linq" />
+    </ItemGroup>
+</Project>
